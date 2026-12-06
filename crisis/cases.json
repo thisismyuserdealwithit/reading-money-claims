@@ -1,0 +1,101 @@
+{
+  "title": "Remittance search interest around nine selected events",
+  "source": {
+    "publisher": "TopMoneyCompare",
+    "author": "Sergiy Kyrychenko",
+    "published": "2026-06-01",
+    "url": "https://www.topmoneycompare.co.uk/guides/when-crisis-hits-searches-for-international-money-transfers-spike?utm_source=github&utm_medium=referral&utm_campaign=tmc_dec26&utm_content=crisis",
+    "section": "The Crises Behind the Spikes",
+    "platform": "Google Trends",
+    "extracted": "2026-03-09",
+    "scope": "Worldwide web searches using English terms over ten years"
+  },
+  "fields": {
+    "case_number": "Position in the article’s nine country case studies.",
+    "destination": "Country named in the search, irrespective of where the search originated.",
+    "event_month": "Month assigned to the case, in YYYY-MM format. The precise peak week is unavailable here.",
+    "event": "Short description of the event the researchers associated with the search peak.",
+    "query": "English query using the destination wording shown in the article’s chart labels.",
+    "multiple": "Reported event-week search interest divided by the mean of the four preceding weeks for the same query. Rounded to one decimal place."
+  },
+  "limitations": [
+    "Researchers selected unusual movements, then matched them to events. These nine observations cannot establish the usual response to a crisis or its cause.",
+    "The figures measure relative search interest. They reveal neither search counts nor the value or number of transfers.",
+    "The article gives rounded ratios. Reconstructing its original index values would require the weekly Google Trends series.",
+    "The multi-country estimate for November 2025 uses a different unit of analysis and is excluded."
+  ],
+  "cases": [
+    {
+      "case_number": 1,
+      "destination": "Ukraine",
+      "event_month": "2022-02",
+      "event": "Russia’s full-scale invasion",
+      "query": "send money to Ukraine",
+      "multiple": 18.4
+    },
+    {
+      "case_number": 2,
+      "destination": "Israel",
+      "event_month": "2023-10",
+      "event": "7 October attacks",
+      "query": "send money to Israel",
+      "multiple": 11.9
+    },
+    {
+      "case_number": 3,
+      "destination": "Bangladesh",
+      "event_month": "2025-10",
+      "event": "Protests outside parliament",
+      "query": "send money to Bangladesh",
+      "multiple": 11.2
+    },
+    {
+      "case_number": 4,
+      "destination": "Turkey",
+      "event_month": "2023-02",
+      "event": "Earthquakes in Türkiye",
+      "query": "send money to Turkey",
+      "multiple": 3.2
+    },
+    {
+      "case_number": 5,
+      "destination": "India",
+      "event_month": "2025-10",
+      "event": "Floods and landslides in Darjeeling",
+      "query": "send money to India",
+      "multiple": 3.4
+    },
+    {
+      "case_number": 6,
+      "destination": "Australia",
+      "event_month": "2019-12",
+      "event": "Black Summer bushfires",
+      "query": "send money to Australia",
+      "multiple": 1.6
+    },
+    {
+      "case_number": 7,
+      "destination": "Philippines",
+      "event_month": "2021-12",
+      "event": "Typhoon Rai",
+      "query": "send money to Philippines",
+      "multiple": 1.3
+    },
+    {
+      "case_number": 8,
+      "destination": "United Kingdom",
+      "event_month": "2016-06",
+      "event": "EU membership referendum",
+      "query": "send money to UK",
+      "multiple": 1.3
+    },
+    {
+      "case_number": 9,
+      "destination": "Pakistan",
+      "event_month": "2022-06",
+      "event": "Flooding",
+      "query": "send money to Pakistan",
+      "multiple": 1.2
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "How much of each destination’s remittance income comes from the UK?",
+  "source": "https://www.topmoneycompare.co.uk/guides/following-the-money-the-biggest-uk-remittance-corridors-and-outliers?utm_source=github&utm_medium=referral&utm_campaign=tmc_dec26&utm_content=remittances",
+  "source_section": "Who Depends Most on UK Money?",
+  "source_published": "2026-03-17",
+  "basis": "Rounded annual estimates expressed as 2025 equivalents",
+  "unit": "GBP millions",
+  "selection": "Three destinations with paired UK and worldwide amounts in the article text",
+  "scenario": {
+    "uk_flow_fall_pct": 10,
+    "assumption": "Remittances from every other country stay constant. All falls are positive magnitudes.",
+    "interpretation": "Illustrative sensitivity calculation using rounded inputs"
+  },
+  "destinations": [
+    {
+      "destination": "India",
+      "iso3": "IND",
+      "uk_gbp_m": 4170,
+      "worldwide_gbp_m": 95000,
+      "uk_share_pct": 4.4,
+      "scenario_fall_gbp_m": 417,
+      "scenario_fall_pct_of_worldwide": 0.44
+    },
+    {
+      "destination": "Pakistan",
+      "iso3": "PAK",
+      "uk_gbp_m": 4240,
+      "worldwide_gbp_m": 21000,
+      "uk_share_pct": 20.2,
+      "scenario_fall_gbp_m": 424,
+      "scenario_fall_pct_of_worldwide": 2.02
+    },
+    {
+      "destination": "Kenya",
+      "iso3": "KEN",
+      "uk_gbp_m": 810,
+      "worldwide_gbp_m": 3000,
+      "uk_share_pct": 27.0,
+      "scenario_fall_gbp_m": 81,
+      "scenario_fall_pct_of_worldwide": 2.70
+    }
+  ]
+}
