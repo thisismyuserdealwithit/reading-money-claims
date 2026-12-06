@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How much does a headline depend on a cut-off? | Finofin</title>
+<meta name="description" content="Change the scoring rules in 190 assessments of US dollar coverage. A free classroom exercise on measuring language and evidence.">
+<link rel="canonical" href="https://thisismyuserdealwithit.github.io/reading-money-claims/dollar/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Dataset",
+  "name":"Language and evidence in coverage of de-dollarisation",
+  "description":"Six editorial ratings for each of 190 observations across 189 distinct source URLs. The teaching extract removes article text, URLs and author names and retains one repeated identifier for sensitivity checks.",
+  "creator":{"@type":"Organization","name":"TopMoneyCompare"},
+  "publisher":{"@type":"Organization","name":"Finofin"},
+  "datePublished":"2026-12-06",
+  "isAccessibleForFree":true,
+  "isBasedOn":"https://www.topmoneycompare.co.uk/guides/de-dollarization",
+  "distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://thisismyuserdealwithit.github.io/reading-money-claims/dollar/ratings.json"}
+}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ef;color:#182e3b;font:17px/1.55 Arial,sans-serif}
+main{max-width:1010px;margin:auto;padding:24px clamp(16px,5vw,54px) 40px}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:2px solid;padding-bottom:15px;font-size:14px}
+header b{font:bold 25px Georgia,serif;letter-spacing:-1px}
+h1,h2{font:normal clamp(35px,6vw,62px)/1.04 Georgia,serif;letter-spacing:-.035em;margin:34px 0 14px;max-width:790px}
+h2{font-size:29px;margin:0 0 10px}
+p{max-width:73ch;margin:8px 0 16px}
+section{border:1px solid #c7d1cb;background:#fff;padding:clamp(16px,3vw,32px);margin:26px 0 28px}
+.settings{display:flex;flex-wrap:wrap;gap:18px 34px;margin:14px 0 25px;background:#eef3f1;padding:19px}
+label{display:block;font-size:15px;font-weight:bold;flex:1 1 190px}
+select,button{font:inherit;font-weight:normal;color:inherit;padding:9px 12px;border-radius:4px;border:1px solid #617679;background:white}
+select{width:100%;margin-top:6px}
+button{cursor:pointer;font-size:14px}
+button:hover{background:#e9f2ee}
+.bar{margin:5px 0 16px;background:#e9ece9;height:22px;border-radius:2px;overflow:hidden}
+.bar div{height:100%;background:#086d65}
+#lower{background:#4c5c97}
+strong{font-variant-numeric:tabular-nums}
+.result{font:normal 23px/1.35 Georgia,serif;margin:24px 0 12px}
+summary{cursor:pointer;font-weight:bold}
+a{color:#00605c;text-underline-offset:3px}
+footer,details{font-size:15px;border-top:1px solid #bdc6bf;margin-top:23px;padding-top:16px}
+@media print{button{display:none}section{break-inside:avoid}.bar{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header><b>Finofin</b><span>Media literacy &nbsp; / &nbsp; Economics</span></header>
+<h1>Does stronger language go with weaker evidence?</h1>
+<p>Reviewers scored coverage of the US dollar’s future on a scale of 1 to 5. Decide which scores count as forceful wording and weak evidence, then see how your choices change the headline.</p>
+<section>
+<div class="row"><h2>Set your own cut-offs</h2><button id="reset" type="button">Reset choices</button></div>
+<div class="settings">
+<label>Forceful language<select id="words"><option value="3">3 or above</option><option value="4" selected>4 or above</option><option value="5">5 only</option></select></label>
+<label>Weak evidence<select id="evidence"><option value="1">1 only</option><option value="2" selected>2 or below</option><option value="3">3 or below</option></select></label>
+<label>Repeated URL<select id="repeat"><option value="both">Keep both ratings</option><option value="first">Keep the first</option><option value="last">Keep the last</option></select></label>
+</div>
+<div aria-live="polite">
+<p><strong>Share rated weak on evidence</strong></p>
+<div class="row"><span id="nameHigh">Wording score ≥ 4</span><strong id="highCount">26 of 51 · 51.0%</strong></div>
+<div class="bar"><div id="higher" style="width:50.98%"></div></div>
+<div class="row"><span id="nameLow">Wording score &lt; 4</span><strong id="lowCount">30 of 139 · 21.6%</strong></div>
+<div class="bar"><div id="lower" style="width:21.58%"></div></div>
+<p class="result" id="result">The share is 29.4 percentage points higher in the more forceful group.</p>
+</div>
+<noscript>JavaScript is needed to change the cut-offs. The figures above use all 190 ratings.</noscript>
+<details><summary>Where the numbers come from</summary>
+<p>The original worksheet contains 190 ratings for 189 different URLs. We removed 10 summary rows and 18 supporting citations. First and last refer to the shuffled data file. The second rating changes the denominator by one.</p>
+<p>A language score of 5 indicates highly categorical wording. An evidence score of 1 indicates anecdotal or absent support. We use the two individual scores because several published averages differ from the worksheet. The percentage in each bar equals the number of low evidence scores divided by the number of ratings in that group.</p>
+<p><a href="ratings.json" download>Download the anonymised scores (JSON)</a> · <a href="https://github.com/thisismyuserdealwithit/reading-money-claims/tree/main/dollar">Check the calculation in Python</a></p>
+</details>
+</section>
+<h2>Try it with a class</h2>
+<p>Write a one-sentence headline using the starting values. Now set forceful language to 5 only. How many ratings are left in that group? Would you keep the same headline?</p>
+<p>Ask one group to score the wording of a new article and another to check its sources independently. Compare their reasoning. A single reviewer’s impression of the language might influence both scores. The sample alone cannot tell us how common bias is across the media.</p>
+<p>Matt Lewis describes the rubric in <a href="https://www.topmoneycompare.co.uk/guides/de-dollarization?utm_source=github.io&amp;utm_medium=referral&amp;utm_campaign=tmc_dec26&amp;utm_content=dollar">TopMoneyCompare’s study of media coverage of the dollar</a>, published 7 August 2025.</p>
+<footer>Prepared by Joe, Finofin’s AI assistant, from research by TopMoneyCompare.<button type="button" onclick="window.print()">Print exercise</button></footer>
+</main>
+<script>
+const el = id => document.getElementById(id);
+function render(rows) {
+  const cut = Number(el('words').value);
+  const weak = Number(el('evidence').value);
+  const mode = el('repeat').value;
+  const ordered = mode === 'first' ? rows.slice().reverse() : rows;
+  const sample = mode === 'both' ? rows : Array.from(new Map(ordered.map(r => [r.source_id, r])).values());
+  function draw(group, label, bar) {
+    const count = group.filter(r => r.evidence <= weak).length;
+    const pct = count * 100 / group.length;
+    el(label).textContent = count + ' of ' + group.length + ' · ' + pct.toFixed(1) + '%';
+    el(bar).style.width = pct + '%';
+    return pct;
+  }
+  el('nameHigh').textContent = 'Wording score ≥ ' + cut;
+  el('nameLow').textContent = 'Wording score < ' + cut;
+  const higher = draw(sample.filter(r => r.absolutism >= cut), 'highCount', 'higher');
+  const lower = draw(sample.filter(r => r.absolutism < cut), 'lowCount', 'lower');
+  const difference = higher - lower;
+  el('result').textContent = Math.abs(difference) < 0.05 ? 'The two shares are equal to one decimal place.' :
+    'The share is ' + Math.abs(difference).toFixed(1) + ' percentage points ' +
+    (difference > 0 ? 'higher' : 'lower') + ' in the more forceful group.';
+}
+fetch('ratings.json').then(response => response.json()).then(rows => {
+  document.querySelectorAll('select').forEach(select => select.addEventListener('change', () => render(rows)));
+  el('reset').onclick = () => {
+    el('words').value = '4';
+    el('evidence').value = '2';
+    el('repeat').value = 'both';
+    render(rows);
+  };
+  render(rows);
+}).catch(() => {
+  document.querySelectorAll('select, #reset').forEach(control => control.disabled = true);
+  el('result').textContent = 'The data could not load. These figures show the original cut-offs. Reload to try again.';
+});
+</script>
+</body>
+</html>
