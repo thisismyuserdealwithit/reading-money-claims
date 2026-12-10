@@ -1,5 +1,7 @@
 # Reading claims about money
 
+[How much of Kenya’s remittance income comes from the UK?](kenya/) Compare Kenya’s household survey with an earlier estimate and check how exchange rates affected the cost of a £120 transfer.
+
 Three questions for a newsroom, economics class or data club. Each exercise includes the figures and the calculation. Python 3 runs them offline using the standard library.
 
 * [Does forceful wording go with weaker evidence?](dollar/) Change the definition of forceful language and check the result across 190 ratings. One article appears twice.

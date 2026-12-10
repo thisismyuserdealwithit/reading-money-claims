@@ -1,5 +1,7 @@
 # What if remittances from the UK fell by 10%?
 
+**Kenya update, 10 December 2026.** The exercise below uses an earlier model. Kenya’s household survey put the UK share at 2.4% of cash receipts and 3.9% including goods for June 2024 to May 2025. [Compare the sources and reproduce the calculations](../kenya/).
+
 Pakistan and India each receive an estimated £4.2 billion a year from the UK. A 10% fall in those payments would reduce Pakistan’s total remittance inflows by about 2% and India’s by about 0.4%, assuming payments from other countries held steady. Kenya would lose a smaller sum, £81 million, but that represents about 2.7% of its inflows.
 
 The difference comes from the denominator. India receives an estimated £95 billion from all countries combined, Pakistan £21 billion and Kenya £3 billion. The exercise uses the three destinations for which the text gives both figures. [TopMoneyCompare, *Following the Money*, 17 March 2026](https://www.topmoneycompare.co.uk/guides/following-the-money-the-biggest-uk-remittance-corridors-and-outliers?utm_source=github&utm_medium=referral&utm_campaign=tmc_dec26&utm_content=remittances)
