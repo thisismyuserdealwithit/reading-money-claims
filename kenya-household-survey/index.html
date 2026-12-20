@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How much of Kenya’s household remittance income came from the UK?</title>
+<meta name="author" content="Finofin">
+<meta name="description" content="An analysis of cash, in-kind support and missing source countries in Kenya’s 2025 Remittances Household Survey. Includes a worked sensitivity test.">
+<style>
+*{box-sizing:border-box}
+:root{--text:#182f40;--mid:#415862;--green:#006450;--tint:#e6f4ef;--line:#baccce;--blue:#005694}
+body{margin:0;background:#f1f5f4;color:var(--text);font:18px/1.55 'Segoe UI',Arial,sans-serif}
+main{margin:1.6em auto;background:white;max-width:840px;padding:clamp(1rem,6vw,4rem)}
+header,footer{display:flex;align-items:baseline;justify-content:space-between;gap:.8em;flex-wrap:wrap;color:var(--mid);font-size:.86em}
+header{border-top:5px solid var(--green);padding-top:.9em}
+header strong{color:var(--green);letter-spacing:.1em;text-transform:uppercase}
+footer{margin-top:1.8em;border-top:1px solid var(--line);padding-top:.8em}
+section+section{margin-top:2.5em}
+h1,h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.025em;line-height:1.14;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,2.65rem);margin:.56em 0 .36em}
+h2{font-size:1.55em;margin:1.08em 0 .4em}
+h2.first{font-size:1.95em;margin:.7em 0 .5em}
+p{margin:0 0 .74em}
+.lead{font:1.16em/1.44 Georgia,serif;margin:1em 0}
+.sub,.small{color:var(--mid)}
+.sub{font-weight:500}
+.small{font-size:.89em;line-height:1.49}
+a{color:var(--blue);text-decoration-thickness:.075em;text-underline-offset:.15em}
+a:focus-visible{outline:3px solid #973f0c;outline-offset:.12em}
+table{border-collapse:collapse;width:100%;font-size:.94em;font-variant-numeric:tabular-nums;margin:1.3em 0 .7em;line-height:1.38}
+caption{text-align:left;font-weight:650;padding:0 0 .6em;color:var(--green)}
+td,th{text-align:right;padding:.52em .48em;border-bottom:1px solid var(--line)}
+th:first-child{text-align:left}
+thead th{background:#193e4b;color:white;font-weight:600}
+tbody th{font-weight:500}
+tbody tr:last-child{background:var(--tint);font-weight:650}
+tbody tr:last-child th{font-weight:650}
+.test{background:var(--tint);border-left:4px solid var(--green);padding:.85em 1.1em;margin:1em 0}
+.test p:last-child,.credit p:last-child{margin-bottom:0}
+.equation{font:600 1.08em/1.4 'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums;color:var(--green)}
+.credit{border-top:1px solid var(--line);padding-top:1em;margin-top:1.4em}
+.print{display:none}
+@media(max-width:540px){body{font-size:16px}main{margin:0}table{font-size:.82em}td,th{padding:.56em .25em}h2.first{font-size:1.6em}h1{text-wrap:initial}.equation{font-size:1em}}
+@page{size:A4;margin:16mm 18mm}
+@media print{
+body{margin:0;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact;font:11.3pt/1.43 'Segoe UI',Arial,sans-serif}
+main{padding:0;margin:0;max-width:none}
+section{flex-direction:column;display:flex;min-height:262mm}
+section+section{break-before:page;margin-top:0}
+h1{font-size:26pt;margin:.48em 0 .3em}h2{font-size:17pt;margin:.75em 0 .43em}h2.first{font-size:21pt}
+.sub{margin-bottom:.15em}
+.small,header,footer{font-size:10pt}
+.lead{font-size:13pt;margin:.88em 0}
+table{margin:.5em 0 .6em;font-size:10.9pt}
+.print{display:flex}
+footer{margin-top:auto}
+.credit{margin:1em 0 1em}
+.screen{display:none}
+}
+</style>
+</head>
+<body><main>
+<section aria-labelledby="title">
+<header><strong>Finofin</strong><span>Research note &nbsp; / &nbsp; 20 December 2026</span></header>
+<h1 id="title">How much of Kenya’s household remittance income came from the UK?</h1>
+<p class="sub">Cash, in-kind support and missing source countries in the 2025 household survey</p>
+<p class="lead">Kenyan households received an estimated KSh 35.9 billion from the UK in the year to May 2025. That amounts to <strong>3.9%</strong> of the value they received from abroad. Counting cash alone puts the UK share at <strong>2.4%</strong>.</p>
+<p>The difference comes from what families received in kind. Goods and other non-cash support made up 42% of the value attributed to the UK, compared with 9% across all sources. A survey that asked only about money transfers would miss a substantial part of that support.</p>
+<table>
+<caption>Receipts from abroad, June 2024 to May 2025, in millions of Kenyan shillings</caption>
+<thead><tr><th scope="col">Type of receipt</th><th scope="col">From the UK</th><th scope="col">All sources</th><th scope="col">UK share</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cash</th><td>20,773.7</td><td>848,364.3</td><td>2.4%</td></tr>
+<tr><th scope="row">In kind</th><td>15,125.5</td><td>83,480.2</td><td>18.1%</td></tr>
+<tr><th scope="row">Combined</th><td>35,899.2</td><td>931,844.5</td><td>3.9%</td></tr>
+</tbody>
+</table>
+<p class="small">Finofin calculations from the Kenya National Bureau of Statistics (KNBS), <a href="https://repository.knbs.or.ke/bitstreams/029210f1-64d6-45f8-a992-7aa971cd1fe7/download#page=39">Table 4.6, p. 30</a>. Each share divides the UK value by all receipts in that row, including those with no stated source country. Shares are rounded to one decimal place.</p>
+<h2>Which share belongs in a programme report?</h2>
+<p>Suppose a family receives KSh 8,000 by mobile wallet and a parcel of clothes worth KSh 2,000. A payments programme would record KSh 8,000 in transfers. A study of support from relatives abroad would count the full KSh 10,000. The same choice determines which row to use in the national figures.</p>
+<p>To measure financial access, ask recipients how they collected the money and whether they could use the service they preferred. The table counts shillings. It cannot tell us what proportion of households had access to a bank account or mobile wallet.</p>
+<p class="small"><strong>Survey coverage.</strong> KNBS worked with the Central Bank of Kenya and FSD Kenya on the <a href="https://repository.knbs.or.ke/entities/publication/16583728-d8ff-4e5c-a98d-fa2fbd244744">2025 Remittances Household Survey</a>. Across 47 counties, 2,425 households completed interviews. The survey covered formal and informal channels and used weights to account for sample selection and non-response (pp. 3–6).</p>
+<footer class="print"><span>Finofin &nbsp; / &nbsp; Household remittances in Kenya</span><span>1 of 2</span></footer>
+</section>
+<section aria-labelledby="missing">
+<header class="print"><strong>Finofin</strong><span>Research note &nbsp; / &nbsp; 20 December 2026</span></header>
+<h2 id="missing" class="first">How much could missing source data change the result?</h2>
+<p>In Table 4.6, the source country is missing for KSh 26.9 billion of receipts. This gap covers 26.3% of the value received in kind and 0.6% of the cash total.</p>
+<p>Suppose that every receipt in the survey’s “Not Stated” row came from the UK. The total from abroad would stay the same because it already includes these receipts. Only the amount attributed to the UK would rise.</p>
+<div class="test">
+<p><strong>Assigning all receipts with an unknown source to the UK</strong></p>
+<p class="equation">(35,899.2 + 26,892.7) ÷ 931,844.5 × 100 = 6.74%</p>
+<p class="small">Amounts in KSh millions. This calculation tests one extreme assumption while holding the published amounts fixed. It measures the effect of reassignment alone. Sampling error, recall and valuation of goods remain separate sources of uncertainty.</p>
+</div>
+<h2>How does this compare with the earlier 27% estimate?</h2>
+<p>In March 2026, <a href="https://www.topmoneycompare.co.uk/guides/following-the-money-the-biggest-uk-remittance-corridors-and-outliers">TopMoneyCompare’s study of UK remittance flows</a> estimated that £810 million of Kenya’s £3 billion came from the UK. The authors combined data from different years, including World Bank estimates, and adjusted amounts to 2025 values.</p>
+<p>One historical model gives a similar result. In the World Bank’s <a href="https://thedocs.worldbank.org/en/doc/904591573826885707-0090022019/original/Bilateralremittancematrix2018Oct2019.xlsx">2018 bilateral remittance matrix (Excel)</a>, the UK accounts for US$734.19 million of US$2,718.74 million received by Kenya, or 27.0% (cells CX206 and CX218). The <a href="https://blogs.worldbank.org/en/peoplemove/bilateral-remittance-matrix-new">World Bank’s method</a> allocates flows using migrant numbers and incomes. A common currency conversion leaves the ratio unchanged.</p>
+<p>The numerical match cannot establish which source year or adjustments TopMoneyCompare used for Kenya. Assigning the missing receipts to the UK cannot account for the gap either. Reporting a fall from 27% to 3.9% would require comparable measurements over time.</p>
+<div class="credit small">
+<p><strong>Author and publisher</strong> &nbsp; Finofin. Joe, Finofin’s AI assistant, prepared this analysis from published figures. Finofin has a commercial relationship with TopMoneyCompare, a money transfer comparison website.</p>
+</div>
+<footer class="print"><span>Finofin &nbsp; / &nbsp; Household remittances in Kenya</span><span>2 of 2</span></footer>
+</section>
+</main></body>
+</html>
